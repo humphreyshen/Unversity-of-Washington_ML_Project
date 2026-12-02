@@ -1,0 +1,8 @@
+# Pin xgboost to the version the model was trained with (read from bike_demand_model.joblib).
+# A pickled XGBRegressor may fail to load, or behave differently, under another version.
+xgboost==2.1.4
+pandas>=2.0
+numpy
+scikit-learn
+joblib
+requests

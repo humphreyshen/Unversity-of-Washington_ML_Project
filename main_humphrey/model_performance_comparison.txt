@@ -1,0 +1,226 @@
+========================================
+
+Model Run Time: 2026-11-12 00:34:54.037749
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  12.9015  26.1646  0.7031  0.6016
+Linear Regression - Test   16.6241  31.7041  0.6836  0.6056
+XGBoost - Train             8.2046  15.6357  0.8940  0.4316
+XGBoost - Test             13.3912  23.2870  0.8293  0.5243
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 3
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 00:35:36.546217
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  12.9015  26.1646  0.7031  0.6016
+Linear Regression - Test   16.6241  31.7041  0.6836  0.6056
+XGBoost - Train             5.4528   9.9979  0.9566  0.2901
+XGBoost - Test             12.9595  22.7689  0.8368  0.5224
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 5
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 12:35:43.067016
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  12.9015  26.1646  0.7031  0.6016
+Linear Regression - Test   16.6241  31.7041  0.6836  0.6056
+XGBoost - Train             5.4528   9.9979  0.9566  0.2901
+XGBoost - Test             12.9595  22.7689  0.8368  0.5224
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 5
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 13:34:11.284440
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  12.5416  25.0814  0.7271  0.5959
+Linear Regression - Test   16.2305  30.8109  0.7012  0.6004
+XGBoost - Train             5.3612   9.6997  0.9592  0.2875
+XGBoost - Test             12.8954  22.4914  0.8408  0.5344
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 5
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 14:28:16.125146
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  12.5416  25.0814  0.7271  0.5959
+Linear Regression - Test   16.2305  30.8109  0.7012  0.6004
+XGBoost - Train             6.5665  11.9393  0.9382  0.3606
+XGBoost - Test             13.1780  23.0221  0.8332  0.5322
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 14:50:38.924660
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  12.5416  25.0814  0.7271  0.5959
+Linear Regression - Test   16.2305  30.8109  0.7012  0.6004
+XGBoost - Train             8.1004  15.4162  0.8969  0.4250
+XGBoost - Test             12.8930  21.6175  0.8529  0.5343
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 15:00:05.381331
+
+Performance Comparison:
+                                MAE     RMSE      R2   RMSLE
+Linear Regression - Train   12.5416  25.0814  0.7271  0.5959
+Linear Regression - Test    16.2305  30.8109  0.7012  0.6004
+XGBoost - Train              8.1004  15.4162  0.8969  0.4250
+XGBoost - Test              12.8930  21.6175  0.8529  0.5343
+XGBoost Original Y - Train   9.7411  17.9076  0.8609  0.7103
+XGBoost Original Y - Test   16.3283  25.7035  0.7921  0.8318
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+Original-Y XGBoost Parameters:
+{'objective': 'reg:squarederror', 'base_score': None, 'booster': None, 'callbacks': None, 'colsample_bylevel': None, 'colsample_bynode': None, 'colsample_bytree': 0.8, 'device': None, 'early_stopping_rounds': 50, 'enable_categorical': False, 'eval_metric': 'rmse', 'feature_types': None, 'gamma': None, 'grow_policy': None, 'importance_type': None, 'interaction_constraints': None, 'learning_rate': 0.05, 'max_bin': None, 'max_cat_threshold': None, 'max_cat_to_onehot': None, 'max_delta_step': None, 'max_depth': 4, 'max_leaves': None, 'min_child_weight': 5, 'missing': nan, 'monotone_constraints': None, 'multi_strategy': None, 'n_estimators': 1000, 'n_jobs': None, 'num_parallel_tree': None, 'random_state': 42, 'reg_alpha': None, 'reg_lambda': 5, 'sampling_method': None, 'scale_pos_weight': None, 'subsample': 0.8, 'tree_method': None, 'validate_parameters': None, 'verbosity': None}
+Original-Y XGBoost best_iteration: 999
+
+========================================
+
+Model Run Time: 2026-11-12 15:08:55.650111
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  45.7689  71.6040  0.7255  0.5898
+Linear Regression - Test   70.1779  99.1061  0.7171  0.5862
+XGBoost - Train            19.6975  36.0161  0.9306  0.2500
+XGBoost - Test             54.9620  82.0070  0.8063  0.3830
+
+XGBoost Parameters:
+n_estimators: 1000
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 15:19:15.010637
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  27.1309  46.0893  0.8863  0.3458
+Linear Regression - Test   39.0716  63.4057  0.8842  0.3310
+XGBoost - Train            17.5663  32.9136  0.9420  0.2419
+XGBoost - Test             54.2821  80.5818  0.8130  0.3850
+
+XGBoost Parameters:
+n_estimators: 3000
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 15:31:40.374327
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  27.1309  46.0893  0.8863  0.3458
+Linear Regression - Test   39.0716  63.4057  0.8842  0.3310
+XGBoost - Train            14.3895  24.5048  0.9679  0.2206
+XGBoost - Test             29.8595  49.4926  0.9294  0.2831
+
+XGBoost Parameters:
+n_estimators: 857
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+
+========================================
+
+Model Run Time: 2026-11-12 16:04:56.895779
+
+Performance Comparison:
+                               MAE     RMSE      R2   RMSLE
+Linear Regression - Train  27.1309  46.0893  0.8863  0.3458
+Linear Regression - Test   39.0716  63.4057  0.8842  0.3310
+XGBoost - Train            14.3895  24.5048  0.9679  0.2206
+XGBoost - Test             29.8595  49.4926  0.9294  0.2831
+
+XGBoost Parameters:
+n_estimators: 857
+learning_rate: 0.05
+max_depth: 4
+subsample: 0.8
+colsample_bytree: 0.8
+random_state: 42
+
+

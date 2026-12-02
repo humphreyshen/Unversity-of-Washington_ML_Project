@@ -1,0 +1,17 @@
+# ── 你指定要略過的 ──
+.env
+.env.*
+logs/
+ideas/
+old_version/
+Test/
+
+# ── 系統與工具產生的檔案（建議一起略過）──
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# ── 選用：每天產生的預測 CSV，不想上傳的話把下一行的 # 拿掉 ──
+# demo/outputs/ß
